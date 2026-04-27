@@ -281,13 +281,15 @@ export default function Home() {
       </main>
 
       {/* ── Footer ─────────────────────────────────────────── */}
-      <footer className="border-t border-[#1e293b] py-5 text-center flex flex-col gap-1">
-        <p className="text-xs text-slate-600">
-          Taaramayam · Weather via <span className="text-slate-500">NWS</span> · No accounts, no ads
-        </p>
+      <footer className="border-t border-[#1e293b] py-6 text-center flex flex-col items-center gap-3">
+        <a
+          href="/about"
+          className="inline-flex items-center gap-1.5 rounded-full border border-[#38bdf8]/30 bg-[#38bdf8]/10 px-4 py-1.5 text-xs font-medium text-[#38bdf8] hover:bg-[#38bdf8]/20 transition-colors"
+        >
+          ✦ About Taaramayam
+        </a>
         <p className="text-xs text-slate-700">
-          <a href="/about" className="hover:text-slate-500 transition-colors">About</a>
-          {" · "}
+          No accounts, no ads ·{" "}
           <a href="https://ko-fi.com/madhuhas" target="_blank" rel="noopener noreferrer" className="hover:text-slate-500 transition-colors">Ko-fi</a>
           {" · "}
           <a href="https://github.com/sponsors/Madhuhas" target="_blank" rel="noopener noreferrer" className="hover:text-slate-500 transition-colors">Sponsor</a>
